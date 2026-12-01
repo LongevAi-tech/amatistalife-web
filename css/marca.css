@@ -1,0 +1,34 @@
+/* Amatista Life · tokens de marca (v2, 1-dic-2026)
+   Dirección: editorial y cinematográfica. Fotos reales a sangre, títulos en serif fino, secciones claras
+   alternadas con secciones casi negras teñidas de ciruela. El ciruela es para botones y lo importante.
+   Inspiración: TYSHA (el día medido, «quiet, not far»), Mejuma (paisaje y fichas), The Bend Club
+   (mañana, tarde y noche; formulario sobre el paisaje), Legacy y Life Care (evaluación y accesibilidad). */
+:root {
+  color-scheme: light;
+  /* color */
+  --tinta: #1C1318;          /* casi negro con ciruela: texto y secciones oscuras */
+  --tinta-2: #5B4957;        /* texto secundario (7.9:1 sobre papel) */
+  --ciruela: #562649;        /* el color del logo: botones y énfasis */
+  --ciruela-hondo: #2A1724;  /* franjas oscuras */
+  --orquidea: #9B4678;       /* acento puntual */
+  --malva: #C48AA3;          /* detalles sobre oscuro */
+  --lila: #DED3DC;           /* rayas */
+  --niebla: #F1ECF0;         /* secciones claras alternas */
+  --papel: #FBF9FA;          /* fondo */
+  --blanco: #FFFFFF;
+  --en-oscuro: #F4EEF2;      /* texto sobre oscuro */
+  --en-oscuro-2: #C2B0BD;    /* secundario sobre oscuro */
+  --verde: #2E7356;
+  --ambar: #9A6512;
+  --error: #B3261E;
+
+  /* tipografía */
+  --serif: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* medidas */
+  --ancho: 1240px;
+  --radio: 4px;
+  --curva: cubic-bezier(.7, 0, .2, 1);
+  --alto-barra: 72px;
+}
