@@ -25,7 +25,7 @@ window.AMATISTA = {
     horarios: ["10:00", "12:00", "13:30", "16:00"],
     dias: [1, 2, 3, 4, 5, 6],   // 0 domingo, 1 lunes … 6 sábado
     diasAMostrar: 10,
-    cerrado: []                 // fechas sin visitas, p. ej. "2026-12-25"
+    cerrado: ["2026-12-25", "2027-01-01"] // fechas sin visitas, p. ej. "2026-12-25"
   },
 
   // Precios vigentes (catálogo de noviembre de 2026). Mensualidad de 30 días.
