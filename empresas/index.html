@@ -127,22 +127,39 @@
   </div>
 </section>
 
-<!-- ================= CALENDARIO DE CUIDADO ================= -->
-<section class="seccion fechas" id="fechas" aria-labelledby="t-fechas">
-  <div class="envoltura">
-    <div class="encabezado">
-      <h2 id="t-fechas">El cuidado tiene fechas.</h2>
-      <p>Así se ven las primeras 16 semanas de cada residente. Cada punto es una consulta.</p>
+<!-- ================= EMPRESAS · UN DÍA EN EL CLUB Y QUÉ INCLUYE (7-dic-2026) =================
+     Reemplaza el calendario de especialistas (es de Residencia: en el Club de Día las consultas no van incluidas). -->
+<section class="seccion envoltura dia-club" id="incluye" aria-labelledby="t-incluye">
+  <div class="encabezado">
+    <h2 id="t-incluye">Un día en el Club, de 9:00 a 16:00</h2>
+    <p>Lo que viven los papás de sus colaboradores mientras ellos trabajan.</p>
+  </div>
+  <!-- Línea del día del Club (9:00 a 16:00). Se usa en Club de Día y en Empresas -->
+  <ol class="linea-dia">
+    <li><b>9:00</b><span>Pasamos por él o por ella a su casa, si contrató transporte.</span></li>
+    <li><b>9:30</b><span>Desayuno y signos vitales con enfermería.</span></li>
+    <li><b>Mañana</b><span>La actividad del día: tai chi, huerto terapia, fisioterapia, yoga o ejercicio funcional. Refrigerio a las 12:00.</span></li>
+    <li><b>14:30</b><span>Comida en el comedor, con vista a la presa.</span></li>
+    <li><b>Tarde</b><span>NeuroGym, talleres o juegos. Medicamentos a su hora, si los necesita.</span></li>
+    <li><b>16:00</b><span>Regreso a casa.</span></li>
+  </ol>
+
+  <div class="club-incluye">
+    <div>
+      <h3>Incluido en la membresía</h3>
+      <ul>
+        <li><svg class="ic"><use href="#i-cubiertos"/></svg><span>Desayuno, refrigerio y comida</span></li>
+        <li><svg class="ic"><use href="#i-esteto"/></svg><span>Enfermería toda la jornada: signos vitales y medicamentos a su hora</span></li>
+        <li><svg class="ic"><use href="#i-sol"/></svg><span>Actividades del día y convivencia</span></li>
+      </ul>
     </div>
-    <div class="matriz-marco">
-      <div class="matriz" id="matriz" role="table" aria-label="Calendario de seguimiento de 16 semanas"></div>
+    <div>
+      <h3>Se agrega aparte</h3>
+      <ul>
+        <li><svg class="ic"><use href="#i-auto"/></svg><span>Transporte desde su casa: $80 por día</span></li>
+        <li><svg class="ic"><use href="#i-cal"/></svg><span>Consultas con especialistas, como médico, psicología o nutrición. Si alguna familia las necesita, lo vemos en la propuesta.</span></li>
+      </ul>
     </div>
-    <ul class="matriz-clave">
-      <li><span class="m-punto m-ingreso"></span>Valoración de ingreso</li>
-      <li><span class="m-punto m-lleno"></span>Consulta</li>
-      <li><span class="m-barra-mini"></span>Todos los días</li>
-    </ul>
-    <p class="nota">Además: análisis clínicos cada cuatrimestre y un expediente clínico digital que la familia puede consultar con el equipo.</p>
   </div>
 </section>
 
@@ -169,7 +186,7 @@
 <!-- ================= APP AMATISTA EN CASA ================= -->
 <section class="seccion envoltura app-banda" id="en-casa" aria-labelledby="t-app">
   <div class="app-txt">
-    <p class="app-et">Gratis todo 2027 si se registra en 2026</p>
+    <p class="app-et">Un año gratis · registro hasta el 1 de marzo de 2027</p>
     <h2 id="t-app">¿Cuida a alguien <em>en casa?</em></h2>
     <p>Amatista en Casa es la app para el cuidado diario de un adulto mayor en casa: bitácora del día, medicamentos, ficha de emergencia y la familia conectada.</p>
     <div class="acciones">
@@ -177,6 +194,8 @@
       <a class="enlace-linea" href="../cuidado-en-casa/"><span>Cómo funciona</span></a>
     </div>
   </div>
+  <!-- Teléfono con la pantalla real de la app (concepto, datos de muestra): herramientas/captura_app.py · 7-dic-2026 -->
+  <figure class="tel app-tel"><img src="../img/app-pantalla-720.jpg" srcset="../img/app-pantalla-720.jpg 720w, ../img/app-pantalla-1170.jpg 1170w" sizes="280px" width="720" height="1558" alt="Pantalla de inicio de la app Amatista en Casa: a quién cuida, su semáforo del día y los anillos de hidratación, medicinas, movimiento y ánimo" loading="lazy"></figure>
   <ul class="app-lista">
     <li><svg class="ic"><use href="#i-recibo"/></svg>Bitácora del día</li>
     <li><svg class="ic"><use href="#i-pastilla"/></svg>Medicamentos: nombre, hora y si los tomó</li>
@@ -264,7 +283,7 @@
       <a href="../club-de-dia/">Club de Día y Day Pass</a>
       <a href="../estancia-temporal/">Estancia temporal</a>
       <a href="../empresas/">Club de Día para empresas</a>
-      <a href="../cuidado-en-casa/">App Amatista en Casa, gratis 2027</a>
+      <a href="../cuidado-en-casa/">App Amatista en Casa, un año gratis</a>
       <a href="../visita/">Agendar visita guiada</a>
       <a href="https://longevai.com" target="_blank" rel="noopener">LongevAi, nuestro sistema de salud</a>
       <a href="https://wa.me/524448490679" data-wa="pie-alianzas" data-wa-msg="Hola, me interesa conocer el modelo Amatista para una alianza o una nueva casa." target="_blank" rel="noopener">Alianzas y nuevas casas</a>

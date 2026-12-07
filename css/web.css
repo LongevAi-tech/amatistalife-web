@@ -322,7 +322,7 @@
 
 /* Pieza: video real (Club) */
 .w-video { background: var(--noche); }
-.wvi-marco { position: relative; width: 100%; aspect-ratio: 1 / 1; max-height: 92vh; overflow: hidden; }
+.wvi-marco { position: relative; width: 100%; aspect-ratio: 9 / 16; max-height: 88svh; overflow: hidden; }
 .wvi-marco video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .wvi-marco::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15, 10, 13, .1) 40%, rgba(15, 10, 13, .78)); pointer-events: none; }
 .wvi-txt { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 18px; padding-bottom: clamp(28px, 5vw, 56px); }
@@ -333,8 +333,11 @@
 .wvi-btn[aria-pressed="true"] .wvi-pausa, .w-video.quieto .wvi-btn .wvi-pausa { display: none; }
 @media (min-width: 700px) {
   .w-video { padding: clamp(3.5rem, 7vw, 6rem) max(18px, calc((100vw - var(--ancho)) / 2 + 18px)); }
-  .wvi-marco { aspect-ratio: 16 / 9; border-radius: 2px; }
-  .wvi-txt { padding-inline: clamp(24px, 4vw, 48px); }
+  /* Video vertical a su tamaño real junto al título: no se estira, así no se pixelea */
+  .wvi-marco { aspect-ratio: auto; max-height: none; overflow: visible; display: grid; grid-template-columns: minmax(0, 34rem) auto; justify-content: center; align-items: end; gap: clamp(28px, 6vw, 120px); }
+  .wvi-marco video { grid-column: 2; grid-row: 1; width: auto; height: min(80vh, 760px); aspect-ratio: 9 / 16; border-radius: 2px; }
+  .wvi-marco::after { display: none; }
+  .wvi-txt { position: static; grid-column: 1; grid-row: 1; flex-direction: column; align-items: flex-start; justify-content: end; gap: 28px; max-width: none; margin: 0; padding: 0 0 6px; }
 }
 
 /* Pieza: la casa (riel de fotos, Residencia y Estancia) */

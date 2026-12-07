@@ -30,11 +30,11 @@ window.AMATISTA = {
   // Precios vigentes (diciembre de 2026). Mensualidad de 30 días.
   habitaciones: [
     { id: "h01", nombre: "Módulo compartido", planta: "Planta alta", privacidad: "Módulo compartido", bano: "Baño funcional", mensual: 25800, estado: "pregunte" },
-    { id: "h02", nombre: "Habita 1", planta: "Planta baja, sin escaleras", privacidad: "Dormitorio privado en loft compartido", bano: "Baño propio", mensual: 30000, estado: "pregunte" },
-    { id: "h03", nombre: "Módulo completo privado", planta: "Planta alta", privacidad: "Módulo completo, de uso exclusivo", bano: "Baño privado", mensual: 30000, estado: "pregunte" },
-    { id: "h04", nombre: "Habita 3", planta: "Planta baja, sin escaleras", privacidad: "Dormitorio privado", bano: "Baño amplio, cómodo para dar apoyo", mensual: 33000, estado: "pregunte" },
-    { id: "h05", nombre: "Habitación privada con baño amplio", planta: "Planta alta", privacidad: "Habitación 100 % privada", bano: "Baño privado amplio", mensual: 33000, estado: "pregunte" },
-    { id: "h06", nombre: "Loft grande privado", planta: "Opción con más espacio", privacidad: "Loft completo con sala y cocineta", bano: "Baño propio y clóset a la medida", mensual: 38200, estado: "pregunte" }
+    { id: "h02", nombre: "Habita 1", planta: "Planta baja, sin escaleras", privacidad: "Dormitorio privado en loft compartido", bano: "Baño propio", mensual: 29680, estado: "pregunte" },
+    { id: "h03", nombre: "Módulo completo privado", planta: "Planta alta", privacidad: "Módulo completo, de uso exclusivo", bano: "Baño privado", mensual: 29680, estado: "pregunte" },
+    { id: "h04", nombre: "Habita 3", planta: "Planta baja, sin escaleras", privacidad: "Dormitorio privado", bano: "Baño amplio, cómodo para dar apoyo", mensual: 32880, estado: "pregunte" },
+    { id: "h05", nombre: "Habitación privada con baño amplio", planta: "Planta alta", privacidad: "Habitación 100 % privada", bano: "Baño privado amplio", mensual: 32880, estado: "pregunte" },
+    { id: "h06", nombre: "Loft grande privado", planta: "Opción con más espacio", privacidad: "Loft completo con sala y cocineta", bano: "Baño propio y clóset a la medida", mensual: 38040, estado: "pregunte" }
   ],
 
   // Reseñas de Google: llenar cuando se confirme la calificación actual.

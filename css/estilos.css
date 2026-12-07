@@ -103,6 +103,14 @@ body.menu-abierto .menu .menu-wa { font: 600 1rem/1 var(--sans); color: var(--ci
 .enlace-wa { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: var(--blanco); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(255, 255, 255, .45); }
 .enlace-wa:hover { border-color: var(--blanco); }
 .heroe-corto { min-height: min(72svh, 700px); }
+/* Portada de la app (Cuidado en casa): fondo de marca y la pantalla real de la app en un teléfono */
+.heroe-app { background: radial-gradient(90% 80% at 82% 55%, #5b2a4d 0%, #2a1724 58%, #1c1218 100%); align-items: center; }
+.heroe-app .heroe-tel { justify-self: center; width: min(240px, 64vw); margin-top: 18px; }
+@media (min-width: 960px) {
+  .heroe-app .heroe-txt { grid-template-columns: minmax(0, 1fr) auto; column-gap: clamp(48px, 6vw, 112px); align-items: end; }
+  .heroe-app .heroe-txt > * { grid-column: 1; }
+  .heroe-app .heroe-tel { grid-column: 2; grid-row: 1 / span 4; align-self: center; width: 300px; margin: 0; }
+}
 
 /* ---------- pruebas ---------- */
 .pruebas { list-style: none; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 16px; padding-block: 30px; border-bottom: 1px solid var(--lila); }
@@ -387,6 +395,13 @@ legend { padding: 0; }
 .linea-dia { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--lila); }
 .linea-dia li { display: grid; grid-template-columns: 6.4rem 1fr; gap: 14px; padding-block: 14px; border-bottom: 1px solid var(--lila); }
 .linea-dia b { font: 400 1.6rem/1.1 var(--serif); color: var(--ciruela); font-variant-numeric: tabular-nums; }
+/* Empresas: qué incluye la membresía del Club y qué va aparte */
+.club-incluye { display: grid; gap: 28px; margin-top: clamp(32px, 4vw, 52px); }
+.club-incluye h3 { font: 400 1.5rem/1.15 var(--serif); color: var(--ciruela); margin: 0 0 12px; }
+.club-incluye ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.club-incluye li { display: grid; grid-template-columns: 1.4rem 1fr; gap: 12px; align-items: start; color: var(--tinta-2); font-size: 1.0625rem; }
+.club-incluye .ic { width: 1.4rem; height: 1.4rem; color: var(--ciruela); margin-top: 2px; }
+@media (min-width: 900px) { .club-incluye { grid-template-columns: 1fr 1fr; gap: 64px; } }
 .club-precios { background: var(--niebla); }
 .planes { display: grid; gap: 16px; }
 .plan { display: grid; gap: 16px; align-content: start; background: var(--blanco); border: 1px solid var(--lila); border-radius: var(--radio); padding: 26px 22px; }
@@ -538,11 +553,19 @@ body { padding-bottom: 76px; }
 .app-lista li { display: flex; gap: 12px; align-items: center; padding-block: 16px; border-top: 1px solid var(--lila); font: 400 1.45rem/1.2 var(--serif); }
 .app-lista li:last-child { border-bottom: 1px solid var(--lila); }
 .app-lista .ic { color: var(--ciruela); width: 1.4rem; height: 1.4rem; }
+/* Teléfono: marco sencillo alrededor de la pantalla real de la app (sin brillos) */
+.tel { margin: 0; width: min(280px, 72vw); padding: 9px; border-radius: 44px; background: #1d1519; box-shadow: 0 36px 70px -34px rgba(43, 22, 36, .55); }
+.tel img { display: block; width: 100%; height: auto; border-radius: 35px; }
+.app-banda { grid-template-areas: "txt" "tel" "lista"; }
+.app-txt { grid-area: txt; }
+.app-tel { grid-area: tel; justify-self: center; }
+.app-lista { grid-area: lista; }
 .ingreso > .btn { margin-top: 32px; }
 @media (min-width: 640px) { .tres-4 { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 960px) {
   .lgv-in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: start; }
-  .app-banda { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 72px; align-items: start; }
+  .app-banda { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "txt tel" "lista tel"; column-gap: clamp(56px, 7vw, 120px); row-gap: 40px; align-items: start; }
+  .app-tel { align-self: center; }
   .tres-4 { grid-template-columns: repeat(4, 1fr); }
 }
 

@@ -92,6 +92,7 @@
       setTimeout(function () {
         udImg.src = raiz + "img/" + b.getAttribute("data-img") + ".jpg";
         udImg.alt = b.getAttribute("data-alt");
+        udImg.style.objectPosition = b.getAttribute("data-pos") || "";
         udFrase.textContent = b.getAttribute("data-frase");
         udImg.classList.remove("cambiando");
       }, reducir ? 0 : 380);
