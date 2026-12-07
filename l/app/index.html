@@ -19,8 +19,9 @@
 <link rel="stylesheet" href="../../fonts/fonts.css">
 <link rel="stylesheet" href="../../css/marca.css">
 <link rel="stylesheet" href="../../css/estilos.css">
+<link rel="stylesheet" href="../../css/landing.css">
 </head>
-<body data-pagina="casa" data-raiz="../../" data-angulo="app" data-wa-msg="Hola, quiero información de la app Amatista en Casa." class="con-heroe">
+<body data-pagina="casa" data-raiz="../../" data-angulo="app" data-wa-msg="Hola, quiero información de la app Amatista en Casa." class="landing">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
@@ -55,6 +56,7 @@
     <symbol id="i-edificio" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20"/><path d="M8 7h4M8 11h4M8 15h4"/></symbol>
     <symbol id="i-auto" viewBox="0 0 24 24"><path d="M5 17H3v-5l2-5h10l4 5h2v5h-2"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5M5 12h14"/></symbol>
     <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="p-casa" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M24 3.5 44.5 22v22.5h-41V22Z"/></g></symbol><symbol id="p-residencia" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M24 3.5 44.5 22v22.5h-41V22Z"/><path d="M12 39v-9h24v9M12 35h24M14.5 30v-3.2h7V30"/></g></symbol><symbol id="p-club" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M24 3.5 44.5 22v22.5h-41V22Z"/><circle cx="24" cy="33" r="4.2"/><path d="M24 24.5v2.3M24 39.2v2.3M15.5 33h2.3M30.2 33h2.3M18 27l1.6 1.6M28.4 37.4 30 39M18 39l1.6-1.6M28.4 28.6 30 27"/></g></symbol><symbol id="p-daypass" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M24 3.5 44.5 22v22.5h-41V22Z"/><path d="M14 27h20v4.2a2.8 2.8 0 0 0 0 5.6V41H14v-4.2a2.8 2.8 0 0 0 0-5.6Z"/><path d="M22.6 31.4 25 30v8"/></g></symbol><symbol id="p-estancia" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M24 3.5 44.5 22v22.5h-41V22Z"/><path d="M15 29h18v12H15ZM15 33h18M19.5 26.5v5M28.5 26.5v5"/><path d="M21 37.5h6"/></g></symbol><symbol id="p-empresas" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M24 3.5 44.5 22v22.5h-41V22Z"/><path d="M13.5 30h21v11h-21ZM20 30v-3h8v3M13.5 34.5h21"/></g></symbol><symbol id="p-app" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M24 3.5 44.5 22v22.5h-41V22Z"/><rect x="19" y="25" width="10" height="17" rx="2"/><path d="M22.8 38.6h2.4"/></g></symbol>
   </defs>
 </svg>
 <header class="barra" id="barra">
@@ -68,107 +70,54 @@
 </header>
 
 <main>
-<!-- ================= PORTADA ================= -->
-<section class="heroe heroe-corto" id="inicio">
-  <div class="heroe-foto">
-    <img id="heroe-img" src="../../img/vista-1200.jpg" srcset="../../img/vista-720.jpg 720w, ../../img/vista-1200.jpg 960w" sizes="100vw" width="960" height="1280" alt="Dos personas mayores miran el paisaje por un ventanal" fetchpriority="high" style="object-position: 50% 40%">
-  </div>
-  <div class="heroe-txt">
-    <p class="lugar"><svg class="ic"><use href="#i-hogar"/></svg>Amatista en Casa · para quienes cuidan en casa</p>
-    <h1 id="heroe-h1">Para quienes cuidan en casa: Amatista en Casa, gratis todo 2027.</h1>
-    <p class="sub" id="heroe-sub">Bitácora del día, medicamentos, ficha de emergencia y la familia conectada. Regístrese antes del 31 de diciembre de 2026.</p>
-    <div class="acciones">
-      <a class="btn btn-claro" href="https://longevai.com/" target="_blank" rel="noopener" data-cta="portada"><span class="btn-t">Crear mi cuenta gratis</span><span class="btn-i" aria-hidden="true"><svg><use href="#i-flecha"/></svg><svg><use href="#i-flecha"/></svg></span></a>
-      <a class="enlace-wa" href="https://wa.me/524448490679" data-wa="app-portada" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg><span>Preguntar por WhatsApp</span></a>
+<!-- Landing de anuncio · app Amatista en Casa (v5). Meta: crear la cuenta. -->
+<section class="l-portada" id="inicio">
+  <div class="envoltura lp-in">
+    <div class="lp-txt">
+      <p class="lp-lugar">Amatista en Casa · para quienes cuidan a un adulto mayor en casa</p>
+      <h1 id="heroe-h1">Para quienes cuidan en casa: Amatista en Casa, gratis todo 2027.</h1>
+      <p class="sub" id="heroe-sub">Bitácora del día, medicamentos, ficha de emergencia y la familia conectada. Regístrese antes del 31 de diciembre de 2026.</p>
+      <ul class="lp-check">
+        <li><svg class="ic"><use href="#i-check"/></svg>Bitácora del día y medicamentos a su hora</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Ficha de emergencia, que nunca se cobra</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Hermanos e hijos ven lo mismo, aunque vivan lejos</li>
+      </ul>
+      <dl class="lp-datos">
+        <div><dt>Precio</dt><dd>Gratis todo 2027</dd></div>
+        <div><dt>Condición</dt><dd>Registrarse antes del 31 de diciembre de 2026</dd></div>
+        <div><dt>Registro</dt><dd>Con su correo, en longevai.com</dd></div>
+      </dl>
+    </div>
+    <div class="lp-agenda">
+      <div class="agenda lp-app">
+        <p class="agenda-titulo">Empiece hoy</p>
+        <ol class="lp-app-pasos">
+          <li><b>Cuenta</b><span>Cree su cuenta con su correo en longevai.com.</span></li>
+          <li><b>Persona</b><span>Agregue a la persona que cuida y sus datos básicos.</span></li>
+          <li><b>Familia</b><span>Invite a sus hermanos o a quien le ayuda a cuidar.</span></li>
+        </ol>
+        <a class="btn btn-ancho" href="https://longevai.com/" target="_blank" rel="noopener" data-cta="portada"><span class="btn-t">Crear mi cuenta gratis</span><span class="btn-i" aria-hidden="true"><svg><use href="#i-flecha"/></svg><svg><use href="#i-flecha"/></svg></span></a>
+        <p class="legal">No sustituye la atención médica ni da diagnósticos. En una emergencia llame al 911.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= QUÉ HACE ================= -->
-<section class="seccion envoltura cambia" aria-labelledby="t-hace">
-  <h2 id="t-hace">Lo que se lleva en la app</h2>
-  <div class="tres tres-4">
-    <article><svg class="ic-g"><use href="#i-recibo"/></svg><h3>Bitácora del día</h3><p>Cómo amaneció, qué comió, cómo durmió. Todo en un lugar, para usted y su familia.</p></article>
-    <article><svg class="ic-g"><use href="#i-pastilla"/></svg><h3>Medicamentos</h3><p>El nombre, la hora y si los tomó. Sin dosis: esas las define su médico.</p></article>
-    <article><svg class="ic-g"><use href="#i-corazon"/></svg><h3>Ficha de emergencia</h3><p>Los datos que hay que tener a la mano si algo pasa. Nunca se cobra.</p></article>
-    <article><svg class="ic-g"><use href="#i-persona"/></svg><h3>La familia conectada</h3><p>Hermanos e hijos ven lo mismo, aunque vivan en otra ciudad.</p></article>
-  </div>
-</section>
-
-<!-- ================= CÓMO EMPEZAR ================= -->
-<section class="seccion envoltura ingreso" aria-labelledby="t-emp-app">
-  <div class="encabezado">
-    <h2 id="t-emp-app">Tres pasos para empezar</h2>
-    <p>Gratis todo 2027 para quienes se registren durante 2026.</p>
-  </div>
-  <ol class="palabras">
-    <li><b>Cuenta</b><span>Cree su cuenta con su correo en longevai.com.</span></li>
-    <li><b>Persona</b><span>Agregue a la persona que cuida y sus datos básicos.</span></li>
-    <li><b>Familia</b><span>Invite a sus hermanos o a quien le ayuda a cuidar.</span></li>
-  </ol>
-  <a class="btn" href="https://longevai.com/" target="_blank" rel="noopener" data-cta="pasos"><span class="btn-t">Crear mi cuenta gratis</span><span class="btn-i" aria-hidden="true"><svg><use href="#i-flecha"/></svg><svg><use href="#i-flecha"/></svg></span></a>
-</section>
-
-<!-- ================= CUANDO HAGA FALTA MÁS ================= -->
-<section class="seccion envoltura empresas-banda" aria-labelledby="t-mas">
-  <svg class="ic-g"><use href="#i-hogar"/></svg>
-  <div>
-    <h2 id="t-mas">Y cuando haga falta más ayuda</h2>
-    <p>Amatista tiene Club de Día de 9:00 a 16:00, estancias con fecha de regreso y Residencia Permanente, en Mexquitic de Carmona.</p>
-  </div>
-  <a class="enlace-linea" href="../../club-de-dia/"><span>Ver el Club de Día</span></a>
-</section>
-
-<!-- ================= PREGUNTAS ================= -->
-<section class="seccion envoltura preguntas" id="preguntas" aria-labelledby="t-faq">
-  <h2 id="t-faq">Preguntas sobre la app</h2>
+<section class="seccion envoltura preguntas l-dudas" id="preguntas" aria-labelledby="t-faq">
+  <div class="ld-cabeza"><h2 id="t-faq">Preguntas sobre la app</h2></div>
   <div class="faq">
     <details><summary>¿Cuánto cuesta?</summary><p>Es gratis todo 2027 para quienes se registren durante 2026. Las urgencias y la ficha de emergencia nunca se cobran.</p></details>
     <details><summary>¿Sustituye al médico?</summary><p>No. Amatista en Casa no sustituye la atención médica ni da diagnósticos. En una emergencia llame al 911.</p></details>
     <details><summary>¿La puede usar la persona mayor?</summary><p>Sí. Tiene una vista sencilla, con letra grande, para quien se cuida a sí mismo.</p></details>
-    <details><summary>¿Qué pasa con mis datos?</summary><p>Los datos se usan solo para el cuidado y se comparten con quien usted invite. Puede consultar el aviso de privacidad dentro de la app.</p></details>
+    <details><summary>¿Y si un día necesitamos más ayuda?</summary><p>Amatista tiene Club de Día de 9:00 a 16:00, estancias con fecha de regreso y Residencia Permanente, en Mexquitic de Carmona.</p></details>
   </div>
 </section>
-
-<!-- ================= UBICACIÓN Y CIERRE ================= -->
-<section class="cierre" id="ubicacion" aria-labelledby="t-cierre">
-  <div class="cierre-foto"><img src="../../img/fachada-720.jpg" srcset="../../img/fachada-720.jpg 720w, ../../img/fachada-1200.jpg 960w" sizes="(min-width: 960px) 40vw, 100vw" width="720" height="960" alt="Fachada de Amatista Life al atardecer" loading="lazy"></div>
-  <div class="cierre-txt">
-    <h2 id="t-cierre">Venga a comer con nosotros. Lo demás lo deciden en familia.</h2>
-    <ul class="datos">
-      <li><svg class="ic"><use href="#i-pin"/></svg><span>Camino a Cerro Prieto km 1.8, Mexquitic de Carmona, S.L.P. A unos 30 minutos del centro de San Luis.</span></li>
-      <li><svg class="ic"><use href="#i-reloj"/></svg><span>Visitas guiadas de lunes a sábado a las 10:00, 12:00, 13:30 (con comida) y 16:00, con café y pan de la casa.</span></li>
-      <li><svg class="ic"><use href="#i-wa"/></svg><span>Admisiones: <span class="sel">+52 444 849 0679</span></span></li>
-    </ul>
-    <div class="acciones">
-      <a class="btn btn-claro" href="../../visita/" data-cta="cierre"><span class="btn-t">Agendar visita guiada</span><span class="btn-i" aria-hidden="true"><svg><use href="#i-flecha"/></svg><svg><use href="#i-flecha"/></svg></span></a>
-      <a class="enlace-linea claro" id="mapa-link" href="#" target="_blank" rel="noopener"><span>Cómo llegar</span></a>
-    </div>
-  </div>
-</section>
-
 
 </main>
-<footer class="pie">
+<footer class="pie pie-landing">
   <div class="envoltura pie-in">
-    <div class="pie-marca">
-      <img src="../../img/logotipo.png" alt="Amatista Life" width="132" height="22">
-      <p>Residencia Permanente, Club de Día y estancias para personas de 60 años o más.</p>
-    </div>
-    <nav class="pie-nav" aria-label="Páginas">
-      <a href="../../residencia/">Residencia para adultos mayores</a>
-      <a href="../../club-de-dia/">Club de Día y Day Pass</a>
-      <a href="../../empresas/">Club de Día para empresas</a>
-      <a href="../../estancia-temporal/">Estancia temporal</a>
-      <a href="../../cuidado-en-casa/">App Amatista en Casa · gratis 2027</a>
-      <a href="https://longevai.com" target="_blank" rel="noopener">LongevAi, nuestro sistema de salud</a>
-      <a href="../../visita/">Agendar visita guiada</a>
-    </nav>
-    <div class="pie-datos">
-      <p>Camino a Cerro Prieto km 1.8, Mexquitic de Carmona, S.L.P. 78480</p>
-      <p>Admisiones: <span class="sel">+52 444 849 0679</span></p>
-      <p>Visitas guiadas de lunes a sábado: 10:00, 12:00, 13:30 y 16:00</p>
-    </div>
+    <img src="../../img/logotipo.png" alt="Amatista Life" width="132" height="22">
+    <p>Camino a Cerro Prieto km 1.8, Mexquitic de Carmona, S.L.P. 78480 · Admisiones: <span class="sel">+52 444 849 0679</span></p>
     <p class="pie-legal">Precios vigentes en diciembre de 2026, sujetos a disponibilidad. <a href="../../aviso-de-privacidad/">Aviso de privacidad</a> · © 2026 Amatista Life</p>
   </div>
 </footer>

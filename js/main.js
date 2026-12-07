@@ -183,11 +183,10 @@
       return '<label class="tile"><input type="radio" name="dia" id="d-' + i + '" value="' + iso(f) + '"><span><small>' + corto(f, { weekday: "short" }) + "</small><strong>" + f.getDate() + "</strong><small>" + corto(f, { month: "short" }) + "</small></span></label>";
     }).join("");
     $("#horas-sel").innerHTML = (V.horarios || []).map(function (h, i) {
-      var comida = V.conComida && h === V.horaComida;
-      return '<label class="tile"><input type="radio" name="hora" id="h-' + i + '" value="' + h + '"><span><strong>' + h + "</strong><small>" + (comida ? "con comida" : "con café") + "</small></span></label>";
+      return '<label class="tile"><input type="radio" name="hora" id="h-' + i + '" value="' + h + '"><span><strong>' + h + "</strong><small>" + (V.minutos || 60) + " min" + "</small></span></label>";
     }).join("");
     var pasoComida = $("#paso-comida span");
-    if (pasoComida) pasoComida.textContent = V.conComida ? "Café y pan de la casa frente a la presa. Si viene a las " + V.horaComida + ", comen juntos: ideal para venir con su mamá o su papá." : "Con un café, para resolver sus dudas sin prisa.";
+    if (pasoComida) pasoComida.textContent = "Un refrigerio ligero frente a la presa, para resolver sus dudas sin prisa.";
     $$('input[name="servicio"]', form).forEach(function (r) { r.addEventListener("change", pintarServicio); });
     pintarServicio();
 
@@ -295,9 +294,9 @@
         ? { t: "Un Day Pass de prueba", p: "Un solo día, de 9:00 a 16:00, con transporte si lo necesita. Sin compromiso: si le gusta, después viene la membresía.", h: raiz + "club-de-dia/#agenda", bt: "Reservar un día" }
         : { t: "El Club de Día", p: "De 9:00 a 16:00, de 2 a 6 días por semana, mientras usted trabaja. Empiece con un Day Pass o una visita.", h: raiz + "club-de-dia/", bt: "Ver el Club de Día" };
       else if (a === "pausa") r = { t: "Una estancia temporal", p: "Unos días o unas semanas con fecha de regreso, con enfermería 24 horas, comidas y actividades.", h: raiz + "estancia-temporal/", bt: "Ver estancias" };
-      else if (b === "no") r = { t: "Una comida en Amatista", p: "Cuando no quiere ni hablarlo, lo mejor es que venga a comer y conozca, sin compromiso. La decisión se toma con ella o con él.", h: agendaLocal, bt: "Agendar visita con comida" };
+      else if (b === "no") r = { t: "Una visita sin compromiso", p: "Cuando no quiere ni hablarlo, lo mejor es que venga a conocer la casa, sin compromiso. La decisión se toma con ella o con él.", h: agendaLocal, bt: "Agendar visita" };
       else if (c === "luego") r = { t: "Una visita sin prisa", p: "Para decidir con información: precio, habitaciones y fechas del cuidado, en 60 minutos y sin compromiso.", h: raiz + "residencia/", bt: "Ver la Residencia" };
-      else r = { t: "La Residencia Permanente", p: "Enfermería 24 horas, médico cada semana y un plan con fechas, desde $25,500 al mes. El siguiente paso es la visita guiada.", h: agendaLocal, bt: "Agendar visita guiada" };
+      else r = { t: "La Residencia Permanente", p: "Enfermería 24 horas, médico cada semana y un plan con fechas, desde $25,800 al mes. El siguiente paso es la visita guiada.", h: agendaLocal, bt: "Agendar visita guiada" };
       $("#quiz-vacio").hidden = true; $("#quiz-ok").hidden = false;
       $("#quiz-titulo").textContent = r.t; $("#quiz-por").textContent = r.p;
       $("#quiz-btn").href = r.h; $("#quiz-btn-t").textContent = r.bt;
@@ -330,7 +329,7 @@
   /* ---------- 10. Calculadora «Haga la cuenta» ---------- */
   var campos = $$("#cuenta-form input");
   if (campos.length) {
-    var minimo = habs.length ? Math.min.apply(null, habs.map(function (h) { return h.mensual; })) : 25500;
+    var minimo = habs.length ? Math.min.apply(null, habs.map(function (h) { return h.mensual; })) : 25800;
     var usada = false;
     var num = function (el) { return Number(el.value.replace(/\D/g, "")) || 0; };
     var calcular = function () {

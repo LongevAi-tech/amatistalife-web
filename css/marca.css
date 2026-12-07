@@ -27,8 +27,12 @@
   --sans: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
 
   /* medidas */
-  --ancho: 1240px;
+  --ancho: 80rem;            /* ~1240 px en laptop, ~1500 px a 1920 */
+  --mono: "Instrument Sans", "Segoe UI", system-ui, sans-serif;   /* etiquetas pequeñas (antes Geist Mono) */
   --radio: 4px;
   --curva: cubic-bezier(.7, 0, .2, 1);
   --alto-barra: 72px;
 }
+
+/* Letra base fluida: 16 px en celular, ~18.7 px a 1920, 21 px a 2560 (en escritorio todo se ve más grande) */
+html { font-size: clamp(16px, .42vw + 10.6px, 21px); }

@@ -4,7 +4,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--alto-barra) + 12px); }
-html.letra-grande { font-size: 115%; }
+html.letra-grande { font-size: calc(clamp(16px, .42vw + 10.6px, 21px) * 1.15); }
 body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 1.0625rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 body:not(.con-heroe) { padding-top: var(--alto-barra); }
 body[data-concepto]:not(.con-heroe) { padding-top: calc(var(--alto-barra) + 30px); }

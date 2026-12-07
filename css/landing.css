@@ -1,0 +1,101 @@
+/* Amatista Life · landings de anuncio (v5, 1-dic-2026)
+   Una sola meta por página: apartar la visita (o el Day Pass, la propuesta o la cuenta).
+   Claridad antes que fotos. Orden del embudo:
+   1) portada con el formulario a la vista  2) el camino en 4 pasos  3) el precio claro
+   4) las dudas de siempre  5) lo que dicen las familias  6) cierre con la misma acción.
+   Sin menú, sin efectos, casi sin fotos. */
+.landing { --linea: rgba(28, 19, 24, .14); }
+.landing .barra { border-bottom-color: var(--lila); }
+.landing .barra-hora { display: none; }
+.landing h2 { font-size: clamp(2.1rem, 3.6vw, 3.4rem); line-height: 1; letter-spacing: -.01em; }
+
+/* ---------- 1. Portada con formulario ---------- */
+.l-portada { background: var(--papel); padding-block: 1.4rem clamp(3rem, 6vw, 5rem); border-bottom: 1px solid var(--lila); }
+.lp-in { display: grid; gap: 1.8rem; align-items: start; }
+.lp-txt { display: grid; gap: 1.1rem; align-content: start; }
+.lp-lugar { margin: 0; font: 500 .7rem/1.5 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--tinta-2); }
+.l-portada h1 { font-size: clamp(2.3rem, 4.4vw, 4.2rem); line-height: 1; letter-spacing: -.012em; color: var(--tinta); max-width: 13em; }
+.l-portada .sub { margin: 0; font-size: clamp(1.06rem, 1.3vw, 1.2rem); color: var(--tinta-2); max-width: 32em; }
+.lp-check { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.lp-check li { display: flex; gap: .6rem; align-items: flex-start; font-size: 1.02rem; }
+.lp-check .ic { color: var(--orquidea); margin-top: .15rem; }
+.lp-datos { margin: .4rem 0 0; display: grid; border-top: 1px solid var(--lila); }
+.lp-datos div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--lila); }
+.lp-datos dt { font: 500 .7rem/1.6 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--tinta-2); }
+.lp-datos dd { margin: 0; font-weight: 600; color: var(--tinta); }
+.lp-agenda .agenda { box-shadow: 0 30px 60px -40px rgba(28, 19, 24, .45); }
+.lp-app { display: grid; gap: 1.1rem; padding: 1.6rem; background: var(--blanco); border: 1px solid var(--lila); border-radius: var(--radio); }
+.lp-app-pasos { margin: 0; padding-left: 1.2rem; display: grid; gap: .8rem; }
+.lp-app-pasos b { display: block; }
+.lp-app-pasos span { color: var(--tinta-2); }
+@media (min-width: 960px) {
+  .l-portada { padding-top: 2.6rem; }
+  .lp-in { grid-template-columns: 1.08fr .92fr; gap: 4.5rem; }
+  .lp-agenda { position: sticky; top: calc(var(--alto-barra) + 1.2rem); }
+}
+
+/* ---------- 2. El camino en 4 pasos ---------- */
+.l-ruta { padding-block: clamp(3.5rem, 7vw, 6rem); }
+.l-ruta h2 { margin-bottom: clamp(1.6rem, 3vw, 2.6rem); }
+.lr-pasos { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.lr-pasos li { position: relative; display: grid; grid-template-columns: 2.6rem 1fr; gap: .2rem 1rem; padding: 1.1rem 0; border-top: 1px solid var(--lila); }
+.lr-n { grid-row: span 2; display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid var(--ciruela); color: var(--ciruela); font: 500 .85rem/1 var(--mono); }
+.lr-pasos b { font-size: 1.12rem; }
+.lr-pasos p { margin: 0; color: var(--tinta-2); max-width: 28em; }
+@media (min-width: 900px) {
+  .lr-pasos { grid-template-columns: repeat(4, 1fr); gap: 1.6rem; }
+  .lr-pasos li { grid-template-columns: 1fr; gap: .6rem; padding: 0; border-top: 0; }
+  .lr-pasos li::before { content: ""; position: absolute; top: 1.1rem; left: 2.8rem; right: -1.2rem; height: 1px; background: var(--lila); }
+  .lr-pasos li:last-child::before { display: none; }
+  .lr-n { grid-row: auto; }
+}
+
+/* ---------- 3. El precio claro ---------- */
+.l-precio { background: var(--niebla); padding-block: clamp(3.5rem, 7vw, 6rem); }
+.lpr-cabeza { display: grid; gap: .8rem; max-width: 44rem; margin-bottom: clamp(1.6rem, 3vw, 2.4rem); }
+.lpr-cabeza p { margin: 0; color: var(--tinta-2); font-size: 1.08rem; }
+.l-precio .cuartos { margin-bottom: clamp(2rem, 4vw, 3rem); }
+.lpr-in { display: grid; gap: 2rem; padding-top: clamp(1.6rem, 3vw, 2.4rem); border-top: 1px solid var(--lila); }
+.lpr-in h3 { margin: 0 0 .9rem; font: 400 1.7rem/1.1 var(--serif); }
+.lpr-aparte p { margin: 0 0 1.4rem; color: var(--tinta-2); max-width: 30em; }
+.l-precio .incluye { margin: 0; }
+.lc-dia { list-style: none; margin: clamp(2rem, 4vw, 3rem) 0 0; padding: 0; display: grid; border-top: 1px solid var(--lila); }
+.lc-dia li { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--lila); }
+.lc-dia b { font: 400 1.4rem/1.1 var(--serif); color: var(--ciruela); }
+.lc-dia span { color: var(--tinta-2); }
+@media (min-width: 960px) {
+  .lpr-in { grid-template-columns: 1.5fr 1fr; gap: 4rem; }
+  .lc-dia { grid-template-columns: repeat(5, 1fr); gap: 1.2rem; border-top: 0; }
+  .lc-dia li { grid-template-columns: 1fr; gap: .3rem; padding-top: .9rem; border-top: 1px solid var(--lila); border-bottom: 0; }
+}
+
+/* ---------- 4. Dudas ---------- */
+.l-dudas { display: grid; gap: 1.4rem; }
+.ld-cabeza { display: grid; gap: .8rem; align-content: start; }
+.ld-cabeza p { margin: 0; color: var(--tinta-2); }
+.ld-cabeza a { color: var(--ciruela); }
+@media (min-width: 960px) { .l-dudas { grid-template-columns: .8fr 1.2fr; gap: 4rem; } .l-dudas .faq { margin-top: 0; } }
+
+/* ---------- 5. Lo que dicen las familias ---------- */
+.l-confianza { padding-block: clamp(3.5rem, 7vw, 6rem); border-top: 1px solid var(--lila); }
+.l-confianza h2 { margin-bottom: clamp(1.4rem, 3vw, 2.4rem); }
+.lco-citas { display: grid; gap: 1.8rem; }
+.lco-citas figure { margin: 0; display: grid; gap: .7rem; align-content: start; padding-top: 1rem; border-top: 1px solid var(--lila); }
+.lco-citas blockquote { margin: 0; font: 400 clamp(1.35rem, 1.9vw, 1.75rem)/1.22 var(--serif); }
+.lco-citas figcaption { font: 500 .7rem/1.5 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--tinta-2); }
+@media (min-width: 900px) { .lco-citas { grid-template-columns: repeat(3, 1fr); gap: 2rem; } }
+
+/* ---------- 6. Cierre ---------- */
+.l-final { background: var(--ciruela-hondo); color: var(--en-oscuro); padding-block: clamp(3.5rem, 7vw, 6rem); }
+.lf-in { display: grid; gap: 2.2rem; align-items: center; }
+.lf-txt { display: grid; gap: 1.2rem; }
+.l-final h2 { color: var(--blanco); max-width: 12em; }
+.lf-txt > p { margin: 0; color: var(--en-oscuro-2); max-width: 30em; }
+.lf-lugar { display: grid; grid-template-columns: 7rem 1fr; gap: 1.2rem; align-items: center; }
+.lf-lugar img { width: 7rem; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 1000px 1000px 0 0; }
+.lf-lugar .datos a { color: var(--blanco); }
+@media (min-width: 960px) { .lf-in { grid-template-columns: 1.2fr .8fr; gap: 4rem; } .lf-lugar { grid-template-columns: 9rem 1fr; } .lf-lugar img { width: 9rem; } }
+
+.pie-landing { padding-block: 2rem 6rem; }
+.pie-landing .pie-in { gap: .8rem; }
+.pie-landing img { width: 7.5rem; filter: brightness(0) invert(1); opacity: .9; }
